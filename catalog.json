@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "updated": "2026-12-17",
+ "categories": [
+  {
+   "id": "sverige",
+   "name": "Sverige",
+   "feeds": [
+    {
+     "name": "Göteborgs-Posten",
+     "url": "https://www.gp.se/rss",
+     "site": "https://www.gp.se",
+     "color": "#2F7DE1"
+    },
+    {
+     "name": "SVT Nyheter",
+     "url": "https://www.svt.se/nyheter/rss.xml",
+     "site": "https://www.svt.se/nyheter",
+     "color": "#E8463A"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/rss/",
+     "site": "https://www.dn.se",
+     "color": "#D6001C"
+    },
+    {
+     "name": "SvD",
+     "url": "https://www.svd.se/feed/articles.rss",
+     "site": "https://www.svd.se",
+     "color": "#1F4E8C"
+    },
+    {
+     "name": "Aftonbladet",
+     "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/",
+     "site": "https://www.aftonbladet.se",
+     "color": "#FFD200"
+    },
+    {
+     "name": "Expressen",
+     "url": "https://feeds.expressen.se/nyheter/",
+     "site": "https://www.expressen.se",
+     "color": "#E30613"
+    },
+    {
+     "name": "Sveriges Radio Ekot",
+     "url": "https://api.sr.se/api/rss/program/83",
+     "site": "https://sverigesradio.se/ekot",
+     "color": "#0BA3DA"
+    }
+   ]
+  },
+  {
+   "id": "varlden",
+   "name": "Världen",
+   "feeds": [
+    {
+     "name": "BBC News",
+     "url": "https://feeds.bbci.co.uk/news/rss.xml",
+     "site": "https://www.bbc.com/news",
+     "color": "#C8102E"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/rss",
+     "site": "https://www.theguardian.com/world",
+     "color": "#3D7CC9"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/xml/rss/all.xml",
+     "site": "https://www.aljazeera.com",
+     "color": "#F2A900"
+    },
+    {
+     "name": "NPR News",
+     "url": "https://feeds.npr.org/1001/rss.xml",
+     "site": "https://www.npr.org",
+     "color": "#5B8DEF"
+    },
+    {
+     "name": "DW",
+     "url": "https://rss.dw.com/rdf/rss-en-all",
+     "site": "https://www.dw.com",
+     "color": "#0C5DA5"
+    },
+    {
+     "name": "SVT Utrikes",
+     "url": "https://www.svt.se/nyheter/utrikes/rss.xml",
+     "site": "https://www.svt.se/nyheter/utrikes",
+     "color": "#E8463A"
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "name": "Ekonomi",
+   "feeds": [
+    {
+     "name": "Dagens industri",
+     "url": "https://www.di.se/rss",
+     "site": "https://www.di.se",
+     "color": "#F49AC1"
+    },
+    {
+     "name": "Breakit",
+     "url": "https://www.breakit.se/feed/artiklar",
+     "site": "https://www.breakit.se",
+     "color": "#FF5A36"
+    },
+    {
+     "name": "SVT Ekonomi",
+     "url": "https://www.svt.se/nyheter/ekonomi/rss.xml",
+     "site": "https://www.svt.se/nyheter/ekonomi",
+     "color": "#E8463A"
+    },
+    {
+     "name": "BBC Business",
+     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+     "site": "https://www.bbc.com/news/business",
+     "color": "#C8102E"
+    }
+   ]
+  },
+  {
+   "id": "teknik",
+   "name": "Teknik",
+   "feeds": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/rss/index.xml",
+     "site": "https://www.theverge.com",
+     "color": "#B84CFF"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://feeds.arstechnica.com/arstechnica/index",
+     "site": "https://arstechnica.com",
+     "color": "#FF6A2B"
+    },
+    {
+     "name": "Feber",
+     "url": "https://feber.se/rss/",
+     "site": "https://feber.se",
+     "color": "#E2001A"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/feed/",
+     "site": "https://techcrunch.com",
+     "color": "#0A9E01"
+    },
+    {
+     "name": "Wired",
+     "url": "https://www.wired.com/feed/rss",
+     "site": "https://www.wired.com",
+     "color": "#9AA4AF"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "feeds": [
+    {
+     "name": "SVT Sport",
+     "url": "https://www.svt.se/sport/rss.xml",
+     "site": "https://www.svt.se/sport",
+     "color": "#E8463A"
+    },
+    {
+     "name": "Sportbladet",
+     "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/sportbladet/",
+     "site": "https://www.aftonbladet.se/sportbladet",
+     "color": "#FFD200"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+     "site": "https://www.bbc.com/sport",
+     "color": "#FFD230"
+    }
+   ]
+  },
+  {
+   "id": "nhl",
+   "name": "NHL",
+   "feeds": [
+    {
+     "name": "Sportsnet NHL",
+     "url": "https://www.sportsnet.ca/hockey/nhl/feed/",
+     "site": "https://www.sportsnet.ca/hockey/nhl",
+     "color": "#D7262E"
+    },
+    {
+     "name": "The Hockey News",
+     "url": "https://thehockeynews.com/rss/THNHOME/full",
+     "site": "https://thehockeynews.com",
+     "color": "#2B6CB0"
+    },
+    {
+     "name": "Yahoo NHL",
+     "url": "https://sports.yahoo.com/nhl/rss.xml",
+     "site": "https://sports.yahoo.com/nhl",
+     "color": "#7E1FFF"
+    },
+    {
+     "name": "CBS Sports NHL",
+     "url": "https://www.cbssports.com/rss/headlines/nhl/",
+     "site": "https://www.cbssports.com/nhl",
+     "color": "#1A6BD0"
+    },
+    {
+     "name": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/feed/",
+     "site": "https://www.dailyfaceoff.com",
+     "color": "#F26522"
+    },
+    {
+     "name": "Pro Hockey Rumors",
+     "url": "https://www.prohockeyrumors.com/feed",
+     "site": "https://www.prohockeyrumors.com",
+     "color": "#3FA34D"
+    },
+    {
+     "name": "ESPN NHL",
+     "url": "https://www.espn.com/espn/rss/nhl/news",
+     "site": "https://www.espn.com/nhl",
+     "color": "#D00000"
+    },
+    {
+     "name": "SVT Sport Hockey",
+     "url": "https://www.svt.se/sport/ishockey/rss.xml",
+     "site": "https://www.svt.se/sport/ishockey",
+     "color": "#E8463A",
+     "filter": [
+      "NHL"
+     ]
+    },
+    {
+     "name": "Expressen Hockey",
+     "url": "https://feeds.expressen.se/hockey/",
+     "site": "https://www.expressen.se/sport/hockey",
+     "color": "#E30613",
+     "filter": [
+      "NHL"
+     ]
+    },
+    {
+     "name": "Sportbladet Hockey",
+     "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/sportbladet/hockey/",
+     "site": "https://www.aftonbladet.se/sportbladet/hockey",
+     "color": "#FFD200",
+     "filter": [
+      "NHL"
+     ]
+    },
+    {
+     "name": "Hockeysverige",
+     "url": "https://hockeysverige.se/feed/",
+     "site": "https://hockeysverige.se",
+     "color": "#1D5FB4",
+     "filter": [
+      "NHL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vetenskap",
+   "name": "Vetenskap",
+   "feeds": [
+    {
+     "name": "Forskning.se",
+     "url": "https://www.forskning.se/feed/",
+     "site": "https://www.forskning.se",
+     "color": "#00857C"
+    },
+    {
+     "name": "BBC Vetenskap",
+     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+     "site": "https://www.bbc.com/news/science_and_environment",
+     "color": "#C8102E"
+    },
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/nature.rss",
+     "site": "https://www.nature.com",
+     "color": "#2F6EB5"
+    },
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/feed/",
+     "site": "https://www.nasa.gov",
+     "color": "#0B3D91"
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "name": "Kultur",
+   "feeds": [
+    {
+     "name": "SVT Kultur",
+     "url": "https://www.svt.se/kultur/rss.xml",
+     "site": "https://www.svt.se/kultur",
+     "color": "#E8463A"
+    },
+    {
+     "name": "DN Kultur",
+     "url": "https://www.dn.se/rss/kultur/",
+     "site": "https://www.dn.se/kultur",
+     "color": "#D6001C"
+    }
+   ]
+  },
+  {
+   "id": "spel",
+   "name": "Spel",
+   "feeds": [
+    {
+     "name": "Eurogamer",
+     "url": "https://www.eurogamer.net/feed",
+     "site": "https://www.eurogamer.net",
+     "color": "#00A1E0"
+    },
+    {
+     "name": "Polygon",
+     "url": "https://www.polygon.com/rss/index.xml",
+     "site": "https://www.polygon.com",
+     "color": "#FF0066"
+    }
+   ]
+  }
+ ]
+}
